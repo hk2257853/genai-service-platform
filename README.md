@@ -10,7 +10,7 @@
 
 ## 🎬 NexusOps Studio Showcase Walkthrough
 
-https://github.com/user-attachments/assets/08427a0d-0896-4b5b-bda8-18794506af79
+https://github.com/user-attachments/assets/e2881fdd-4972-496e-8b15-c4de6a8b7ab5
 
 > 🎥 **2-Minute Walkthrough** — *Demonstrates the unified Mission Control UI interacting with the FastAPI GenAI platform (token streaming, 4-stage hybrid RAG, LangGraph ReAct agent tool reasoning, and human-in-the-loop refund approvals).*
 
